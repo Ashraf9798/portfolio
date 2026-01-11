@@ -1,0 +1,26 @@
+[
+  {
+    "title": "Real-Time Chat Platform",
+    "imageSrc": "/assets/projects/chat_app.png",
+    "description": "Built a real-time chat platform with user authentication and live messaging using the MERN stack and Socket.IO.",
+    "skills": ["JavaScript", "React", "Node.js", "Express.js", "MongoDB", "JWT", "Socket.IO", "bcrypt"],
+    "demo": "https://updated-chat-app-69n8.onrender.com",
+    "source": "https://github.com/Ashraf9798/mern-realtime-chat"
+  },
+  {
+    "title": "E-Commerce Backend System",
+    "imageSrc": "/assets/projects/short_url.png",
+    "description": "Built a scalable backend system with RESTful APIs for products, orders, and payments using Node.js, Express, and MongoDB.",
+    "skills": ["JavaScript", "Node.js", "Express.js", "MongoDB", "REST APIs"],
+    "demo": "https://ecommerce-backend-api-gqek.onrender.com",
+    "source": "https://github.com/Ashraf9798/ecommerce-backend-api"
+  },
+  {
+  "title": "DigiMentor",
+  "imageSrc": "/assets/projects/quiz_app.png",
+  "description": "Built backend services for mentor discovery and student engagement with optimized queries using Node.js, Express, and MongoDB.",
+  "skills": ["React.js", "Node.js", "Express.js", "MongoDB"],
+  "demo": "",
+  "source": "https://github.com/Ashraf9798/Insight-Learning"
+}
+]

@@ -1,0 +1,24 @@
+[
+  {
+    "role": "Teaching Assistant",
+    "organisation": "Coding Blocks Noida",
+    "startDate": "Aug, 2024",
+    "endDate": "Apr, 2025",
+    "experiences": [
+      "Mentored 50+ students in programming fundamentals",
+      "Assisted with debugging and time–space complexity concepts"
+    ],
+    "imageSrc": "assets/history/codingblock.png"
+  },
+  {
+    "role": "Full Stack Developer Training",
+    "organisation": "Future Finders - Mohali",
+    "startDate": "Jan, 2023",
+    "endDate": "Jun, 2023",
+    "experiences": [
+      "Built a real-time MERN chat application with user authentication",
+      "Implemented REST APIs and real-time messaging using Node.js, Express, and Socket.IO"
+    ],
+    "imageSrc": "assets/history/FutureFinders.png"
+  }
+]
