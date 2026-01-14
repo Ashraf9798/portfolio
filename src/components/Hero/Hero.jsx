@@ -9,9 +9,10 @@ export const Hero = () => {
                 <strong>Full-Stack MERN Developer (React | Node.js | MongoDB)</strong> <br />
                 Building scalable and secure web applications.
             </p>
-            <a href="resume/Ashraf_Resume.pdf" download="Ashraf_Resume.pdf" className={styles.contactBtn}>
-            Download Resume
+            <a href="/assets/resume/Ashraf_Ali_Backend_MERN_Developer.pdf" target="_blank" rel="noopener noreferrer" className={styles.contactBtn}>
+              Download Resume
             </a>
+
         </div>
         <img
         src={"/assets/hero/HeroImage.png"}

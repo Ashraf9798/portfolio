@@ -1,26 +1,29 @@
 [
   {
-    "title": "Real-Time Chat Platform",
-    "imageSrc": "/assets/projects/chat_app.png",
-    "description": "Built a real-time chat platform with user authentication and live messaging using the MERN stack and Socket.IO.",
-    "skills": ["JavaScript", "React", "Node.js", "Express.js", "MongoDB", "JWT", "Socket.IO", "bcrypt"],
-    "demo": "https://updated-chat-app-69n8.onrender.com",
-    "source": "https://github.com/Ashraf9798/mern-realtime-chat"
-  },
-  {
     "title": "E-Commerce Backend System",
     "imageSrc": "/assets/projects/short_url.png",
-    "description": "Built a scalable backend system with RESTful APIs for products, orders, and payments using Node.js, Express, and MongoDB.",
+    "description": "Designed APIs to manage products, orders, and payments with a scalable backend architecture for reliable transactions and data consistency.",
     "skills": ["JavaScript", "Node.js", "Express.js", "MongoDB", "REST APIs"],
     "demo": "https://ecommerce-backend-api-gqek.onrender.com",
     "source": "https://github.com/Ashraf9798/ecommerce-backend-api"
   },
+
   {
-  "title": "DigiMentor",
-  "imageSrc": "/assets/projects/quiz_app.png",
-  "description": "Built backend services for mentor discovery and student engagement with optimized queries using Node.js, Express, and MongoDB.",
-  "skills": ["React.js", "Node.js", "Express.js", "MongoDB"],
-  "demo": "",
-  "source": "https://github.com/Ashraf9798/Insight-Learning"
-}
+    "title": "Real-Time Chat Platform",
+    "imageSrc": "/assets/projects/chat_app.png",
+    "description": "Enabled authenticated users to exchange messages in real time with live updates and persistent conversations across sessions.",
+    "skills": ["JavaScript", "React", "Node.js", "Express.js", "MongoDB", "JWT", "Socket.IO", "bcrypt"],
+    "demo": "https://updated-chat-app-69n8.onrender.com",
+    "source": "https://github.com/Ashraf9798/mern-realtime-chat"
+  },
+  
+  {
+    "title": "Recruitment & Hiring System",
+    "imageSrc": "/assets/projects/quiz_app.png",
+    "description": "Implemented job posting and candidate application workflows with secure role-based access and authenticated user management.",
+    "skills": ["JavaScript", "React", "Node.js", "Express.js", "MongoDB", "JWT", "RBAC", "REST APIs"],
+    "demo": "",
+    "source": "https://github.com/Ashraf9798/recruitment-management-backend"
+  }
+
 ]
